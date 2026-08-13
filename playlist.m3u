@@ -1,0 +1,585 @@
+#EXTM3U url-tvg="https://arashrahimi46.github.io/are-iptv-demo/epg.xml"
+#EXTINF:-1 tvg-id="meridian-news-hd.lab" tvg-name="Meridian News HD" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/meridian-news-hd.png?v=4" group-title="News" catchup="default" catchup-days="7",Meridian News HD
+https://arashrahimi46.github.io/are-iptv-demo/live/ch0.ts
+#EXTINF:-1 tvg-id="kestrel-24.lab" tvg-name="Kestrel 24" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/kestrel-24.png?v=4" group-title="News" catchup="default" catchup-days="7",Kestrel 24
+https://arashrahimi46.github.io/are-iptv-demo/live/ch1.ts
+#EXTINF:-1 tvg-id="northwind-report.lab" tvg-name="Northwind Report" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/northwind-report.png?v=4" group-title="News" catchup="default" catchup-days="7",Northwind Report
+https://arashrahimi46.github.io/are-iptv-demo/live/ch2.ts
+#EXTINF:-1 tvg-id="civic-wire.lab" tvg-name="Civic Wire" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/civic-wire.png?v=4" group-title="News",Civic Wire
+https://arashrahimi46.github.io/are-iptv-demo/live/ch3.ts
+#EXTINF:-1 tvg-id="lowland-daily.lab" tvg-name="Lowland Daily" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/lowland-daily.png?v=4" group-title="News",Lowland Daily
+https://arashrahimi46.github.io/are-iptv-demo/live/ch4.ts
+#EXTINF:-1 tvg-id="vertex-sport-1.lab" tvg-name="Vertex Sport 1" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/vertex-sport-1.png?v=4" group-title="Sports" catchup="default" catchup-days="7",Vertex Sport 1
+https://arashrahimi46.github.io/are-iptv-demo/live/ch5.ts
+#EXTINF:-1 tvg-id="vertex-sport-2.lab" tvg-name="Vertex Sport 2" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/vertex-sport-2.png?v=4" group-title="Sports" catchup="default" catchup-days="7",Vertex Sport 2
+https://arashrahimi46.github.io/are-iptv-demo/live/ch6.ts
+#EXTINF:-1 tvg-id="grandstand-hd.lab" tvg-name="Grandstand HD" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/grandstand-hd.png?v=4" group-title="Sports" catchup="default" catchup-days="7",Grandstand HD
+https://arashrahimi46.github.io/are-iptv-demo/live/ch7.ts
+#EXTINF:-1 tvg-id="ironside-arena.lab" tvg-name="Ironside Arena" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/ironside-arena.png?v=4" group-title="Sports",Ironside Arena
+https://arashrahimi46.github.io/are-iptv-demo/live/ch0.ts
+#EXTINF:-1 tvg-id="saltflat-racing.lab" tvg-name="Saltflat Racing" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/saltflat-racing.png?v=4" group-title="Sports",Saltflat Racing
+https://arashrahimi46.github.io/are-iptv-demo/live/ch1.ts
+#EXTINF:-1 tvg-id="chalkline-football.lab" tvg-name="Chalkline Football" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/chalkline-football.png?v=4" group-title="Sports" catchup="default" catchup-days="7",Chalkline Football
+https://arashrahimi46.github.io/are-iptv-demo/live/ch2.ts
+#EXTINF:-1 tvg-id="lumen-cinema.lab" tvg-name="Lumen Cinema" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/lumen-cinema.png?v=4" group-title="Cinema",Lumen Cinema
+https://arashrahimi46.github.io/are-iptv-demo/live/ch3.ts
+#EXTINF:-1 tvg-id="nightfall-pictures.lab" tvg-name="Nightfall Pictures" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/nightfall-pictures.png?v=4" group-title="Cinema",Nightfall Pictures
+https://arashrahimi46.github.io/are-iptv-demo/live/ch4.ts
+#EXTINF:-1 tvg-id="reel-harbour.lab" tvg-name="Reel Harbour" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/reel-harbour.png?v=4" group-title="Cinema",Reel Harbour
+https://arashrahimi46.github.io/are-iptv-demo/live/ch5.ts
+#EXTINF:-1 tvg-id="cinderblock-classics.lab" tvg-name="Cinderblock Classics" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/cinderblock-classics.png?v=4" group-title="Cinema",Cinderblock Classics
+https://arashrahimi46.github.io/are-iptv-demo/live/ch6.ts
+#EXTINF:-1 tvg-id="pipkin-kids.lab" tvg-name="Pipkin Kids" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/pipkin-kids.png?v=4" group-title="Kids",Pipkin Kids
+https://arashrahimi46.github.io/are-iptv-demo/live/ch7.ts
+#EXTINF:-1 tvg-id="doodlebug-tv.lab" tvg-name="Doodlebug TV" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/doodlebug-tv.png?v=4" group-title="Kids",Doodlebug TV
+https://arashrahimi46.github.io/are-iptv-demo/live/ch0.ts
+#EXTINF:-1 tvg-id="sunny-meadow.lab" tvg-name="Sunny Meadow" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/sunny-meadow.png?v=4" group-title="Kids",Sunny Meadow
+https://arashrahimi46.github.io/are-iptv-demo/live/ch1.ts
+#EXTINF:-1 tvg-id="basswave.lab" tvg-name="Basswave" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/basswave.png?v=4" group-title="Music",Basswave
+https://arashrahimi46.github.io/are-iptv-demo/live/ch2.ts
+#EXTINF:-1 tvg-id="amberchord.lab" tvg-name="Amberchord" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/amberchord.png?v=4" group-title="Music",Amberchord
+https://arashrahimi46.github.io/are-iptv-demo/live/ch3.ts
+#EXTINF:-1 tvg-id="neon-tempo.lab" tvg-name="Neon Tempo" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/neon-tempo.png?v=4" group-title="Music",Neon Tempo
+https://arashrahimi46.github.io/are-iptv-demo/live/ch4.ts
+#EXTINF:-1 tvg-id="deep-field.lab" tvg-name="Deep Field" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/deep-field.png?v=4" group-title="Documentary" catchup="default" catchup-days="7",Deep Field
+https://arashrahimi46.github.io/are-iptv-demo/live/ch5.ts
+#EXTINF:-1 tvg-id="terra-vista.lab" tvg-name="Terra Vista" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/terra-vista.png?v=4" group-title="Documentary" catchup="default" catchup-days="7",Terra Vista
+https://arashrahimi46.github.io/are-iptv-demo/live/ch6.ts
+#EXTINF:-1 tvg-id="antikythera.lab" tvg-name="Antikythera" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/antikythera.png?v=4" group-title="Documentary",Antikythera
+https://arashrahimi46.github.io/are-iptv-demo/live/ch7.ts
+#EXTINF:-1 tvg-id="halcyon-one.lab" tvg-name="Halcyon One" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/halcyon-one.png?v=4" group-title="Entertainment" catchup="default" catchup-days="7",Halcyon One
+https://arashrahimi46.github.io/are-iptv-demo/live/ch0.ts
+#EXTINF:-1 tvg-id="bright-parlour.lab" tvg-name="Bright Parlour" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/bright-parlour.png?v=4" group-title="Entertainment",Bright Parlour
+https://arashrahimi46.github.io/are-iptv-demo/live/ch1.ts
+#EXTINF:-1 tvg-id="studio-nine.lab" tvg-name="Studio Nine" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/studio-nine.png?v=4" group-title="Entertainment",Studio Nine
+https://arashrahimi46.github.io/are-iptv-demo/live/ch2.ts
+#EXTINF:-1 tvg-id="hearth---homestead.lab" tvg-name="Hearth & Homestead" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/hearth---homestead.png?v=4" group-title="Lifestyle",Hearth & Homestead
+https://arashrahimi46.github.io/are-iptv-demo/live/ch3.ts
+#EXTINF:-1 tvg-id="wander-route.lab" tvg-name="Wander Route" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/wander-route.png?v=4" group-title="Lifestyle",Wander Route
+https://arashrahimi46.github.io/are-iptv-demo/live/ch4.ts
+#EXTINF:-1 tvg-id="atlas-kitchen.lab" tvg-name="Atlas Kitchen" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/atlas-kitchen.png?v=4" group-title="Lifestyle",Atlas Kitchen
+https://arashrahimi46.github.io/are-iptv-demo/live/ch5.ts
+#EXTINF:-1 tvg-id="longwave-classical.lab" tvg-name="Longwave Classical" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/longwave-classical.png?v=4" group-title="Radio" radio="true",Longwave Classical
+https://arashrahimi46.github.io/are-iptv-demo/live/ch0.ts
+#EXTINF:-1 tvg-id="static-garden-fm.lab" tvg-name="Static Garden FM" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/logos/static-garden-fm.png?v=4" group-title="Radio" radio="true",Static Garden FM
+https://arashrahimi46.github.io/are-iptv-demo/live/ch1.ts
+#EXTINF:-1 tvg-name="Salt & Compass" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/salt---compass.png?v=4" group-title="Drama Movies",Salt & Compass
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Nine Winters" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/nine-winters.png?v=4" group-title="Drama Movies",Nine Winters
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Halberd Moon" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/halberd-moon.png?v=4" group-title="Action Movies",Halberd Moon
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Aerodrome" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/aerodrome.png?v=4" group-title="Family Movies",Aerodrome
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Kelp Auction" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kelp-auction.png?v=4" group-title="Comedy Movies",Kelp Auction
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Lullaby" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lullaby.png?v=4" group-title="Thriller Movies",Lullaby
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Quarry Light" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/quarry-light.png?v=4" group-title="Drama Movies",Quarry Light
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Tin Orchard" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/tin-orchard.png?v=4" group-title="Drama Movies",Tin Orchard
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Vellum Compass" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-compass.png?v=4" group-title="Adventure Movies",Vellum Compass
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Sixteen" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sixteen.png?v=4" group-title="Mystery Movies",Sixteen
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Hollow Transit" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/hollow-transit.png?v=4" group-title="Sci-Fi Movies",Hollow Transit
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Lacquer Room" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lacquer-room.png?v=4" group-title="Thriller Movies",Lacquer Room
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Marrow & Meadow" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marrow---meadow.png?v=4" group-title="Drama Movies",Marrow & Meadow
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Cardamom" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/cardamom.png?v=4" group-title="Comedy Movies",Cardamom
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Glasshouse" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/glasshouse.png?v=4" group-title="Mystery Movies",Glasshouse
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Pale Signal" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pale-signal.png?v=4" group-title="Sci-Fi Movies",Pale Signal
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Bracken Hill" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/bracken-hill.png?v=4" group-title="Horror Movies",Bracken Hill
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ninth Ledger" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-ledger.png?v=4" group-title="Thriller Movies",Ninth Ledger
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Copperwake" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copperwake.png?v=4" group-title="Adventure Movies",Copperwake
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Almond Frost" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/almond-frost.png?v=4" group-title="Romance Movies",Almond Frost
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Sundial Errand" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sundial-errand.png?v=4" group-title="Family Movies",Sundial Errand
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Requiem" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/requiem.png?v=4" group-title="Drama Movies",Requiem
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Neon Fenland" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/neon-fenland.png?v=4" group-title="Sci-Fi Movies",Neon Fenland
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Pewter Coast" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pewter-coast.png?v=4" group-title="Drama Movies",Pewter Coast
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Thistle & Ash" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/thistle---ash.png?v=4" group-title="Historical Movies",Thistle & Ash
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Lantern Bell" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-bell.png?v=4" group-title="Family Movies",Lantern Bell
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Amber Ledge" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/amber-ledge.png?v=4" group-title="Adventure Movies",Amber Ledge
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Undertow" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/undertow.png?v=4" group-title="Horror Movies",Undertow
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Sparrow" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sparrow.png?v=4" group-title="Romance Movies",Sparrow
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Kiln Keeper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kiln-keeper.png?v=4" group-title="Drama Movies",Kiln Keeper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Culvert" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/culvert.png?v=4" group-title="Mystery Movies",Culvert
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Peppercorn" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/peppercorn.png?v=4" group-title="Comedy Movies",Peppercorn
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Loom Verdict" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/loom-verdict.png?v=4" group-title="Historical Movies",Loom Verdict
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Cobalt" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/cobalt.png?v=4" group-title="Sci-Fi Movies",Cobalt
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Rushlight" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/rushlight.png?v=4" group-title="Drama Movies",Rushlight
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Tannery Pact" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/tannery-pact.png?v=4" group-title="Thriller Movies",Tannery Pact
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Wren & Wire" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/wren---wire.png?v=4" group-title="Family Movies",Wren & Wire
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Obsidian" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/obsidian.png?v=4" group-title="Horror Movies",Obsidian
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ferry at Kell" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ferry-at-kell.png?v=4" group-title="Drama Movies",Ferry at Kell
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Sugarpine" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sugarpine.png?v=4" group-title="Comedy Movies",Sugarpine
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Vellum Office S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Vellum Office S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Vellum Office S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Vellum Office S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Vellum Office S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Vellum Office S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Vellum Office S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Vellum Office S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Vellum Office S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Vellum Office S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Vellum Office S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Vellum Office S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Vellum Office S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Vellum Office S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Vellum Office S02E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S02E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Vellum Office S02E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S02E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Vellum Office S03E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S03E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Vellum Office S03E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S03E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Vellum Office S03E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S03E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Vellum Office S03E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S03E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Vellum Office S03E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S03E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Vellum Office S03E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/vellum-office.png?v=4" group-title="Comedy Series",Vellum Office S03E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Harrowgate S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Harrowgate S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Harrowgate S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Harrowgate S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Harrowgate S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Harrowgate S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Harrowgate S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Harrowgate S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Harrowgate S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Harrowgate S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Harrowgate S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Harrowgate S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/harrowgate.png?v=4" group-title="Crime Series",Harrowgate S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E09 Half Measures" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E09 Half Measures
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Static Bloom S01E10 The Understudy" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S01E10 The Understudy
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Static Bloom S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Static Bloom S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Static Bloom S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Static Bloom S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Static Bloom S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Static Bloom S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Static Bloom S02E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S02E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Static Bloom S02E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/static-bloom.png?v=4" group-title="Sci-Fi Series",Static Bloom S02E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Kestrel Hollow S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kestrel-hollow.png?v=4" group-title="Drama Series",Kestrel Hollow S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Kestrel Hollow S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kestrel-hollow.png?v=4" group-title="Drama Series",Kestrel Hollow S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Kestrel Hollow S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kestrel-hollow.png?v=4" group-title="Drama Series",Kestrel Hollow S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Kestrel Hollow S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kestrel-hollow.png?v=4" group-title="Drama Series",Kestrel Hollow S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Kestrel Hollow S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kestrel-hollow.png?v=4" group-title="Drama Series",Kestrel Hollow S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Kestrel Hollow S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kestrel-hollow.png?v=4" group-title="Drama Series",Kestrel Hollow S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Kestrel Hollow S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kestrel-hollow.png?v=4" group-title="Drama Series",Kestrel Hollow S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Kestrel Hollow S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/kestrel-hollow.png?v=4" group-title="Drama Series",Kestrel Hollow S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Brine Line S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Brine Line S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Brine Line S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Brine Line S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Brine Line S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Brine Line S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Brine Line S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Brine Line S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Brine Line S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Brine Line S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Brine Line S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Brine Line S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Brine Line S03E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S03E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Brine Line S03E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S03E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Brine Line S03E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S03E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Brine Line S03E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S03E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Brine Line S03E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S03E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Brine Line S03E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/brine-line.png?v=4" group-title="Thriller Series",Brine Line S03E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E09 Half Measures" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E09 Half Measures
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E10 The Understudy" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E10 The Understudy
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E11 Bramble" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E11 Bramble
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Marmalade S01E12 Signal Loss" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/marmalade.png?v=4" group-title="Comedy Series",Marmalade S01E12 Signal Loss
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S02E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S02E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Ninth Parallel S02E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ninth-parallel.png?v=4" group-title="Sci-Fi Series",Ninth Parallel S02E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E09 Half Measures" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E09 Half Measures
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Copper Kitchen S01E10 The Understudy" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/copper-kitchen.png?v=4" group-title="Lifestyle Series",Copper Kitchen S01E10 The Understudy
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S02E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S02E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Foxglove Manor S02E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/foxglove-manor.png?v=4" group-title="Mystery Series",Foxglove Manor S02E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Ironbark S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ironbark S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Ironbark S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Ironbark S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ironbark S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Ironbark S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Ironbark S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ironbark S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Ironbark S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Ironbark S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ironbark S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Ironbark S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Ironbark S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ironbark S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ironbark.png?v=4" group-title="Drama Series",Ironbark S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E09 Half Measures" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E09 Half Measures
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E10 The Understudy" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E10 The Understudy
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E11 Bramble" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E11 Bramble
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E12 Signal Loss" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E12 Signal Loss
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E13 The Inheritance" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E13 The Inheritance
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Pipkin & Pals S01E14 Low Tide" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/pipkin---pals.png?v=4" group-title="Kids Series",Pipkin & Pals S01E14 Low Tide
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Deep Field S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/deep-field.png?v=4" group-title="Documentary Series",Deep Field S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Deep Field S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/deep-field.png?v=4" group-title="Documentary Series",Deep Field S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Deep Field S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/deep-field.png?v=4" group-title="Documentary Series",Deep Field S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Deep Field S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/deep-field.png?v=4" group-title="Documentary Series",Deep Field S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Deep Field S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/deep-field.png?v=4" group-title="Documentary Series",Deep Field S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Deep Field S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/deep-field.png?v=4" group-title="Documentary Series",Deep Field S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S02E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S02E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Ledger Wars S02E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/ledger-wars.png?v=4" group-title="Crime Series",Ledger Wars S02E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E09 Half Measures" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E09 Half Measures
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Sandpiper Bay S01E10 The Understudy" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/sandpiper-bay.png?v=4" group-title="Drama Series",Sandpiper Bay S01E10 The Understudy
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Quiet Frequency S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/quiet-frequency.png?v=4" group-title="Thriller Series",Quiet Frequency S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Quiet Frequency S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/quiet-frequency.png?v=4" group-title="Thriller Series",Quiet Frequency S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Quiet Frequency S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/quiet-frequency.png?v=4" group-title="Thriller Series",Quiet Frequency S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Quiet Frequency S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/quiet-frequency.png?v=4" group-title="Thriller Series",Quiet Frequency S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Quiet Frequency S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/quiet-frequency.png?v=4" group-title="Thriller Series",Quiet Frequency S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Quiet Frequency S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/quiet-frequency.png?v=4" group-title="Thriller Series",Quiet Frequency S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Lantern Society S01E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S01E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Lantern Society S01E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S01E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Lantern Society S01E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S01E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Lantern Society S01E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S01E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Lantern Society S01E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S01E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Lantern Society S01E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S01E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Lantern Society S01E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S01E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Lantern Society S01E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S01E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Lantern Society S02E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S02E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Lantern Society S02E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S02E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Lantern Society S02E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S02E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Lantern Society S02E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S02E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Lantern Society S02E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S02E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Lantern Society S02E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S02E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Lantern Society S02E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S02E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Lantern Society S02E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S02E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Lantern Society S03E01 Cold Open" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S03E01 Cold Open
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Lantern Society S03E02 The Long Shift" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S03E02 The Long Shift
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
+#EXTINF:-1 tvg-name="Lantern Society S03E03 Salt and Paper" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S03E03 Salt and Paper
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip4.mp4
+#EXTINF:-1 tvg-name="Lantern Society S03E04 Ninth Floor" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S03E04 Ninth Floor
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip5.mp4
+#EXTINF:-1 tvg-name="Lantern Society S03E05 Undercurrent" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S03E05 Undercurrent
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip0.mp4
+#EXTINF:-1 tvg-name="Lantern Society S03E06 The Quiet Part" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S03E06 The Quiet Part
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip1.mp4
+#EXTINF:-1 tvg-name="Lantern Society S03E07 Ledger Entry" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S03E07 Ledger Entry
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip2.mp4
+#EXTINF:-1 tvg-name="Lantern Society S03E08 Windward" tvg-logo="https://arashrahimi46.github.io/are-iptv-demo/posters/lantern-society.png?v=4" group-title="Fantasy Series",Lantern Society S03E08 Windward
+https://arashrahimi46.github.io/are-iptv-demo/vod/clip3.mp4
